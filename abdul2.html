@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>B&b Emporium Business</title>
+  <style>
+    * {margin:0;padding:0;box-sizing:border-box;}
+    body {font-family: Arial, sans-serif;line-height:1.6;background:#f4f4f4;color:#333;}
+    header {background:#006efff3;color:#fff;padding:1rem;text-align:center;}
+    nav {display:flex;justify-content:center;gap:1rem;background:#00d4fa;flex-wrap:wrap;}
+    nav a {color:#fff;text-decoration:none;padding:.5rem 1rem;}
+    nav a:hover {background:#00b5ec;border-radius:5px;}
+    .hero {background:#00b7ff;color:#fff;padding:3rem 1rem;text-align:center;}
+    .hero h1 {font-size:2.5rem;margin-bottom:1rem;}
+
+    .promo-section {margin:2rem auto;max-width:1000px;overflow:hidden;position:relative;background:#fff;padding:1rem;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,.2);}
+    .promo-slider {display:flex;transition:transform 0.5s ease;}
+    .promo-item {min-width:100%;text-align:center;padding:2rem;font-size:1.2rem;font-weight:bold;color:#fff;border-radius:8px;}
+    .promo1 {background:#e74c3c;}
+    .promo2 {background:#3498db;}
+    .promo3 {background:#27ae60;}
+
+    .category {margin:2rem auto;max-width:1200px;padding:1rem;}
+    .category h2 {margin-bottom:1rem;}
+    .grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;}
+    .card {background:#fff;padding:1rem;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,.2);text-align:center;}
+    .card img {max-width:100%;height:150px;object-fit:cover;border-radius:8px;}
+
+    .featured-slider {position:relative;overflow:hidden;margin-top:1.5rem;}
+    .featured-track {display:flex;transition:transform 0.5s ease;}
+    .featured-item {min-width:250px;margin-right:1rem;background:#fff;padding:1rem;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,.2);text-align:center;}
+    .slider-btn {position:absolute;top:40%;transform:translateY(-50%);background:#111;color:#fff;border:none;padding:.5rem;cursor:pointer;border-radius:50%;}
+    .slider-btn.left {left:10px;}
+    .slider-btn.right {right:10px;}
+    
+
+    footer {background:rgb(23, 68, 136);color:#fff;text-align:center;padding:1rem;
+      margin-top:2rem;
+       border-radius: 20px;}
+       #codex{border:5px solid rgba(255, 217, 0, 0.836);border-radius:5px;}
+       
+      
+       
+
+
+  </style>
+</head>
+<body>
+
+  <div id="codex">
+     <header>
+    <h1>B&B Emporium Nexus </h1>
+  </header>
+  <nav>
+    <a href="#bags" class="code">Bags</a>
+    <a href="#shoes" class="code">Shoes</a>
+    <a href="#clothes" class="code">Clothes</a>
+    <a href="#tyres" class="code">Tyres</a>
+    <a href="#headlamps" class="code">Headlamps</a>
+    <a href="#decor" class="code">Home Decor</a>
+  </nav>
+  <section class="hero">
+    <h1>Welcome to B&B Emporium Nexus</h1>
+    <p>Your one-stop shop for bags, shoes, clothes, tyres, headlamps, and home decor!</p>
+    <p>  B&B Emporium Nexus where your satisfaction is our concern 👌👍</p>
+    <p>Location: NO 46  Aguntasolo str off Omilani Bus stop
+                     ijesha,Surulere,Lagos💒
+                     <br>   📞:08148539478
+    </p>
+  </section>
+ </div>
+ 
+  <section class="promo-section">
+    <div class="promo-slider" id="promoSlider">
+      <div class="promo-item promo1">🔥 20% Off All Bags!</div>
+      <div class="promo-item promo2">🚚 Free Delivery on Shoes!</div>
+      <div class="promo-item promo3">🎉 Buy 2 Clothes, Get 1 Free!</div>
+    </div>
+  </section>
+
+  <div class="category" id="bags">
+    <h2>Bags</h2>
+    <div class="grid">
+      <div class="card"><img src="./images/bags4.jpeg" alt="Bag"><p>Leather Bag</p></div>
+      <div class="card"><img src="./images/bags2.jpeg" alt="Bag"><p>Backpack</p></div>
+      <div class="card"><img src="./images/bags3.jpeg" alt="Bag"><p>Casual bags</p></div>
+      <div class="card"><img src="./images/bags.jpeg" alt="Bag"><p> Formal Bags</p></div>
+    </div>
+    <div class="featured-slider">
+      <button class="slider-btn left" onclick="slide('bagsTrack',-1)">❮</button>
+      <div class="featured-track" id="bagsTrack">
+        <div class="featured-item">Featured Bag 1</div>
+        <div class="featured-item">Featured Bag 2</div>
+        <div class="featured-item">Featured Bag 3</div>
+        <div class="featured-item">Featured Bag 4</div>
+      </div>
+      <button class="slider-btn right" onclick="slide('bagsTrack',1)">❯</button>
+    </div>
+  </div>
+
+  <div class="category" id="shoes">
+    <h2>Shoes</h2>
+    <div class="grid">
+      <div class="card"><img src="./images/shoes5.jpg" alt="Shoes"><p>Sport Shoes</p></div>
+      <div class="card"><img src="./images/shoes3.webp" alt="Shoes"><p>Formal Shoes</p></div>
+      <div class="card"><img src="./images/shoes4.jpeg" alt="Shoes"><p>Casual Shoes</p></div>
+      <div class="card"><img src="./images/shoes1.jpg" alt="Shoes"><p>Casual Shoes</p></div>
+      <div class="card"><img src="./images/shoes2.jpg" alt="Shoes"><p>Casual Shoes</p></div>
+      <div class="card"><img src="./images/shoes6.jpg" alt="Shoes"><p>Casual Shoes</p></div>
+    </div>
+    <div class="featured-slider">
+      <button class="slider-btn left" onclick="slide('shoesTrack',-1)">❮</button>
+      <div class="featured-track" id="shoesTrack">
+        <div class="featured-item">Featured Shoe 1</div>
+        <div class="featured-item">Featured Shoe 2</div>
+        <div class="featured-item">Featured Shoe 3</div>
+        <div class="featured-item">Featured Shoe 4</div>
+        <div class="featured-item">Featured Shoe 5</div>
+        <div class="featured-item">Featured Shoe 6</div>
+      </div>
+      <button class="slider-btn right" onclick="slide('shoesTrack',1)">❯</button>
+    </div>
+  </div>
+
+  <div class="category" id="clothes">
+    <h2>Clothes</h2>
+    <div class="grid">
+      <div class="card"><img src="./images/shirt1.jpeg" alt="Clothes"><p>T-Shirt</p></div>
+      <div class="card"><img src="./images/shirt2.jpeg" alt="Clothes"><p>Jacket</p></div>
+      <div class="card"><img src="./images/shirt1.jpeg" alt="Clothes"><p>Jacket</p></div>
+    </div>
+    <div class="featured-slider">
+      <button class="slider-btn left" onclick="slide('clothesTrack',-1)">❮</button>
+      <div class="featured-track" id="clothesTrack">
+        <div class="featured-item">Featured Cloth 1</div>
+        <div class="featured-item">Featured Cloth 2</div>
+        <div class="featured-item">Featured Cloth 3</div>
+      </div>
+      <button class="slider-btn right" onclick="slide('clothesTrack',1)">❯</button>
+    </div>
+  </div>
+
+  <div class="category" id="tyres">
+    <h2>Tyres</h2>
+    <div class="grid">
+      <div class="card"><img src="./images/tyres 1.png" alt="Tyre"><p>Car Tyre</p></div>
+      <div class="card"><img src="./images/tyres 2.jpeg" alt="Tyre"><p>Truck Tyre</p></div>
+      <div class="card"><img src="./images/tyres 3.webp" alt=" tyre"><P> car tyre</P></div>
+    </div>
+    <div class="featured-slider">
+      <button class="slider-btn left" onclick="slide('tyresTrack',-1)">❮</button>
+      <div class="featured-track" id="tyresTrack">
+        <div class="featured-item">Featured Tyre 1</div>
+        <div class="featured-item">Featured Tyre 2</div>
+        <div class="featured-item">Featured Tyre 3</div>
+      </div>
+      <button class="slider-btn right" onclick="slide('tyresTrack',1)">❯</button>
+    </div>
+  </div>
+
+  <div class="category" id="headlamps">
+    <h2>Headlamps</h2>
+    <div class="grid">
+      <div class="card"><img src="./images/headlamp.jpg" alt="Headlamp"><p>LED Headlamp</p></div>
+      <div class="card"><img src="./images/headlamp2.jpg" alt="Headlamp"><p>Xenon Headlamp</p></div>
+      <div class="card"><img src="./images/headlamp3.jpg" alt="Headlamp"><p>Tesla Headlamp</p></div>
+      <div class="card"><img src="./images/headlamp4.jpg" alt="Headlamp"><p>INNOSON Headlamp</p></div>
+    </div>
+    <div class="featured-slider">
+      <button class="slider-btn left" onclick="slide('headlampsTrack',-1)">❮</button>
+      <div class="featured-track" id="headlampsTrack">
+        <div class="featured-item">Featured Headlamp 1</div>
+        <div class="featured-item">Featured Headlamp 2</div>
+        <div class="featured-item">Featured Headlamp 3</div>
+        <div class="featured-item">Featured Headlamp 4</div>
+      </div>
+      <button class="slider-btn right" onclick="slide('headlampsTrack',1)">❯</button>
+    </div>
+  </div>
+
+  <div class="category" id="decor">
+    <h2>Home Decor</h2>
+    <div class="grid">
+      <div class="card"><img src="./images/home1.jpeg" alt="Decor"><p>Wall Art</p></div>
+      <div class="card"><img src="./images/home2.webp" alt="Decor"><p>Decoration</p></div>
+      <div class="card"><img src="./images/home3.webp" alt="Decor"><p>Portable designs</p></div>
+      <div class="card"><img src="./images/home4.webp" alt="Decor"><p>Nature like beaty</p></div>
+      <div class="card"><img src="./images/home5.jpeg" alt="Decor"><p>Colourful Environment</p></div>
+      <div class="card"><img src="./images/home6.jpeg" alt="Decor"><p>Light Attraction</p></div>
+    </div>
+    <div class="featured-slider">
+      <button class="slider-btn left" onclick="slide('decorTrack',-1)">❮</button>
+      <div class="featured-track" id="decorTrack">
+        <div class="featured-item">Featured Decor 1</div>
+        <div class="featured-item">Featured Decor 2</div>
+        <div class="featured-item">Featured Decor 3</div>
+        <div class="featured-item">Featured Decor 4</div>
+        <div class="featured-item">Featured Decor 5</div>
+        <div class="featured-item">Featured Decor 6</div>
+      </div>
+      <button class="slider-btn right" onclick="slide('decorTrack',1)">❯</button>
+    </div>
+  </div>
+
+  <footer>
+    <p>© <span id="year"> B&B Emporium Nexus</span></p>
+  </footer>
+
+  <script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+    Promo slider auto-scroll
+    let promoIndex = 0;
+    const promoSlider = document.getElementById("promoSlider");
+    const promoItems = document.querySelectorAll(".promo-item");
+    setInterval(() => {
+      promoIndex = (promoIndex + 1) % promoItems.length;
+      promoSlider.style.transform = `translateX(-${promoIndex * 100}%)`;
+    }, 3000);
+
+    // Featured sliders logic
+    const positions = {};
+    function slide(trackId, direction) {
+      const track = document.getElementById(trackId);
+      if (!positions[trackId]) positions[trackId] = 0;
+      const items = track.children.length;
+      positions[trackId] = (positions[trackId] + direction + items) % items;
+      track.style.transform = `translateX(-${positions[trackId] * 260}px)`;
+    }
+
+    function autoSlide(trackId) {
+      setInterval(() => {
+        slide(trackId, 1);
+      }, 5000);
+    }
+
+    ["bagsTrack", "shoesTrack", "clothesTrack", "tyresTrack", "headlampsTrack", "decorTrack"].forEach(id => autoSlide(id));
+  </script>
+</body>
+</html>
